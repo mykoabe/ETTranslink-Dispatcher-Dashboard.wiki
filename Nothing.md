@@ -47,9 +47,23 @@ Each property has the following report views.
 
 > To look the configured events go to Behavior > Events 
 
+> Google Tag manager IDs are needed to add events.
+`1. lineupappProd - 'GTM-K5ZJZ3C'
+  --- TODO --- get GTM IDs for other distributers also
+`
 > To add new events to the GA the codebase uses two modules.
    1. [react-ga](https://www.npmjs.com/package/react-ga) - This is a JavaScript module that used to include Google Analytics tracking code in the app.
-   2. [react-gtm-module](https://www.npmjs.com/package/react-gtm-module) - This is a Javascript module is used to implement Google Tag Manager. 
+   2. [react-gtm-module](https://www.npmjs.com/package/react-gtm-module) - This is a Javascript module is used to implement Google Tag Manager.
+
+   How this is configured in the app.
+   The GTM module is initialized in DeviceInfo.js.
+   https://github.com/benyehooda/LineupApp/blob/master/WebApp/src/Stores/DeviceInfo.js#:~:text=const%20googleAnalyticsTrackId%20%3D,tagManagerArgs)%3B
+   
+
+   
+
+  
+ 
 
 
 
