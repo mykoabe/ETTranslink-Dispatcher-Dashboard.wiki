@@ -21,6 +21,17 @@ For LineupApp distributer, a Google Analytics account named 'LineupApp - Web' wa
 2. LineupApp - Web - QA UA-187652104-2
 3. LineupApp - Web - Production UA-187652104-3
 
+#### PagerTec
+For PagerTec distributer, a Google Analytics account named 'FusionWeb' was created. This account contains 3 Google Analytics properties:
+
+***
+1. FusionWebDev UA-184062150-1
+2. FusionWebQA UA-184062150-3
+3. FusionWebProd UA-184062150-4
+
+
+
+
 
 
 
