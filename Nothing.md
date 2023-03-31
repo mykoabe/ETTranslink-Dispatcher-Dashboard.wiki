@@ -81,6 +81,17 @@ Google Tag manager IDs are needed to add events.
 >                                             page load, it should be flagged as a nonInteraction event to avoid skewing bounce rate data.
 >                   6. args.transport	      String. Optional. This specifies the transport mechanism with which hits will be sent. Valid values 
 >                                             include'beacon', 'xhr', or 'image'.
+ 
+         * To apply this in the code see the example below.
+            Example: to log the purchase form open event to google analytics from PurchaseListItem.js
+>                   if (!isCurrentPlan) {
+>                   _attemptPurchase(item);
+>                   // Log the purchase_form_open event to google analytics
+>                   _logAnalyticsEvent({ category: 'Subscriptions', action: 'purchase_form_open' });
+>                   } else if (!isBronze) {
+>                   _revertToBronze();
+>                   }
+    
 #### Read more about events [Here](https://developers.google.com/tag-platform/devguides/events)
 
    
