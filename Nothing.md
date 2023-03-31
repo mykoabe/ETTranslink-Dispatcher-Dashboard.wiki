@@ -59,6 +59,8 @@ Google Tag manager IDs are needed to add events.
 
    https://github.com/benyehooda/LineupApp/blob/master/WebApp/src/Stores/DeviceInfo.js#:~:text=const%20googleAnalyticsTrackId%20%3D,tagManagerArgs)%3B
   
+
+***
    Here there are 3 functions to log different parts of the app
    1. DeviceInfo._logAnalyticsModalView - Used to log Relevant Modal views
         * This function needs to pass modal name as an argument. 
@@ -85,11 +87,11 @@ Google Tag manager IDs are needed to add events.
          * To apply this in the code see the example below.
             Example: to log the purchase form open event to google analytics from PurchaseListItem.js
 >                   if (!isCurrentPlan) {
->                   _attemptPurchase(item);
->                   // Log the purchase_form_open event to google analytics
->                   _logAnalyticsEvent({ category: 'Subscriptions', action: 'purchase_form_open' });
+>                       _attemptPurchase(item);
+>                       // Log the purchase_form_open event to google analytics
+>                       _logAnalyticsEvent({ category: 'Subscriptions', action: 'purchase_form_open' });
 >                   } else if (!isBronze) {
->                   _revertToBronze();
+>                       _revertToBronze();
 >                   }
     
 #### Read more about events [Here](https://developers.google.com/tag-platform/devguides/events)
