@@ -60,6 +60,8 @@ Google Tag manager IDs are needed to add events.
    https://github.com/benyehooda/LineupApp/blob/master/WebApp/src/Stores/DeviceInfo.js#:~:text=const%20googleAnalyticsTrackId%20%3D,tagManagerArgs)%3B
   
 
+
+
 ***
    Here there are 3 functions to log different parts of the app
    1. DeviceInfo._logAnalyticsModalView - Used to log Relevant Modal views
