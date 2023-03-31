@@ -64,7 +64,7 @@ Google Tag manager IDs are needed to add events.
         * This function needs to pass modal name as an argument. 
     
    2. DeviceInfo._logAnalyticsPageView - Used to log Every Screen view 
-        * This function needs three arguments.
+        This function needs three arguments.
           > path	  String. e.g. '/get-involved/other-ways-to-help'
           > trackerNames  Array. Optional. A list of extra trackers to run the command on
           > title	  String. Optional. e.g. 'Other Ways to Help'
