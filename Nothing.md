@@ -47,7 +47,8 @@ Each property has the following report views.
 
 > To look the configured events go to Behavior > Events 
 
-> Google Tag manager IDs are needed to add events.
+Google Tag manager IDs are needed to add events.
+
 `1. lineupappProd - 'GTM-K5ZJZ3C'
   --- TODO --- get GTM IDs for other distributers also
 `
