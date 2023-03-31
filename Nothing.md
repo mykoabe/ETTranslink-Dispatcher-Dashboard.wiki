@@ -81,7 +81,7 @@ Google Tag manager IDs are needed to add events.
 >                                             page load, it should be flagged as a nonInteraction event to avoid skewing bounce rate data.
 >                   6. args.transport	      String. Optional. This specifies the transport mechanism with which hits will be sent. Valid values 
 >                                             include'beacon', 'xhr', or 'image'.
-                                   
+#### Read more about events [Here](https://developers.google.com/tag-platform/devguides/events)
 
    
 
