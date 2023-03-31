@@ -88,6 +88,7 @@ Google Tag manager IDs are needed to add events.
  
          * To apply this in the code see the example below.
             Example: to log the purchase form open event to google analytics from PurchaseListItem.js
+
 >                   if (!isCurrentPlan) {
 >                       _attemptPurchase(item);
 >                       // Log the purchase_form_open event to google analytics
